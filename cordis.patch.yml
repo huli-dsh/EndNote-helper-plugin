@@ -1,0 +1,3 @@
+- insert:
+    - id: endnote-helper
+      name: '@local/endnote-helper'

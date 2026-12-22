@@ -1,0 +1,6 @@
+url: https://github.com/huli-dsh/EndNote-helper-plugin
+name: huli-dsh/EndNote-helper-plugin
+category: tools
+description:
+  en: "EndNote citation helper for DSH with sidebar workflow, numeric and author-year citations, superscript and footnote citations, verified comment conversion, style discovery, native EN fields and aggregate-library ingestion."
+  zh: "DSH 的 EndNote 引文辅助插件，支持数字、作者-年份、上标和脚注引文、批注转引文、期刊样式检索、原生 EndNote 域和汇总库自动入库。"

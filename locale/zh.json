@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EndNote 快速助手",
+    "description": "在左侧栏“自动化任务”下方添加 EndNote 辅助小窗，并保留 endnote_helper 代理工具。小窗可上传论文和期刊要求，检索官方 .ens（失败时上传 .ens 或选择 Numbered / Vancouver），把通过四项核对的 Word 批注转为 EndNote 引文，再生成原生 EN.CITE / EN.REFLIST 稿。可设置 EndNote 数据位置、汇总库位置和论文归档根目录；转换成功后将实际引用记录去重追加到汇总库。正文未引用文献会从书目剔除，并在隔离库副本的 Notes 标记；原库不被修改。底部显示 DSH token 用量。"
+  }
+}

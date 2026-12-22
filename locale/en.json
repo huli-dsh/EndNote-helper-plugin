@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EndNote quick helper",
+    "description": "Adds an EndNote helper panel below Automation Tasks in the sidebar, plus the endnote_helper tool. Upload a paper and journal requirements, locate an official .ens (or upload one / choose Numbered or Vancouver), convert verified comment citations into EndNote citations, and write a native EN.CITE / EN.REFLIST DOCX. Configure the EndNote data location, aggregate-library location and per-paper archive root; after a successful conversion, cited records are deduplicated and appended to the aggregate library. Uncited references leave the final bibliography and are noted in the isolated library copy; originals are untouched. DSH token usage is shown at the bottom."
+  }
+}
